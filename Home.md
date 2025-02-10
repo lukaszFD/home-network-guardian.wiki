@@ -6,31 +6,31 @@ In this project, you are creating a secure, private network environment at home 
 2. Requirements
 Hardware:
 
-    Dell OptiPlex or another device with the following specifications:
+    1. Dell OptiPlex or another device with the following specifications:
         16 GB RAM
         500 GB NVMe SSD
         Intel Core i5 or higher
-    Alternatively, a Raspberry Pi 4B (though a Dell OptiPlex is preferred for this project).
+    2. Alternatively, a Raspberry Pi 4B (though a Dell OptiPlex is preferred for this project).
 
 Software:
 
-    Debian - minimal installation without a graphical interface.
-    Proxmox - to manage virtual machines (VMs) and LXC containers.
-    Pi-hole - for DNS filtering and ad-blocking.
-    Squid Proxy - to control network traffic and block websites.
-    Suricata/Snort - network monitoring and intrusion detection tools.
-    Ansible - for automating deployments and configurations.
+     * Debian - minimal installation without a graphical interface.
+     * Proxmox - to manage virtual machines (VMs) and LXC containers.
+     * Pi-hole - for DNS filtering and ad-blocking.
+     * Squid Proxy - to control network traffic and block websites.
+     * Suricata/Snort - network monitoring and intrusion detection tools.
+     * Ansible - for automating deployments and configurations.
 
 Tools:
 
-    Git - for cloning the repository and version control.
-    Docker (optional) - for running some services in lightweight containers.
+     * Git - for cloning the repository and version control.
+     * Docker (optional) - for running some services in lightweight containers.
 
 3. Hardware Setup
 
-    Prepare a Dell OptiPlex or another server with the required hardware specifications.
-    Install Debian (minimal version, without a graphical interface).
-    Install Proxmox on Debian for managing virtual machines (VM) and LXC containers.
+    * Prepare a Dell OptiPlex or another server with the required hardware specifications.
+    * Install Debian (minimal version, without a graphical interface).
+    * Install Proxmox on Debian for managing virtual machines (VM) and LXC containers.
 
 4. Software Setup
 Pi-hole:
@@ -82,6 +82,7 @@ Sample playbook structure:
 8. Conclusion
 
 The "Secure Home in the Digital World" project aims to create a secure home network environment using tools like Pi-hole, network monitoring, and virtualization. With Ansible automation and Proxmox flexibility, the system can be easily managed and scaled.
+
 9. Additional Resources
 
     Links to documentation for Pi-hole, Squid, Suricata/Snort, and Ansible.
